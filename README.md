@@ -1,4 +1,17 @@
+<div align="center">
+
 # Glass Bridges
+
+**An original Div1/Div2-level competitive programming problem, complete with statement, optimal solution, brute force, generator and tests.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Difficulty](https://img.shields.io/badge/level-Div1%2FDiv2-7aa2f7?style=flat-square)
+![Complexity](https://img.shields.io/badge/time-O(20%20n%20log%20n)-2ea44f?style=flat-square)
+![Tests](https://img.shields.io/badge/test%20cases-included-2ea44f?style=flat-square)
+
+[Problem](#problem-summary) · [Contents](#repository-contents) · [Complexity](#complexity) · [Run](#run) · [Validation](#validation)
+
+</div>
 
 An original Div1/Div2-level competitive programming problem package created for
 a problemsetter assessment.
@@ -125,7 +138,7 @@ included tests, useful for demonstrating common mistakes around:
 Created by **Macharla Naga Manoj Reddy**.
 
 - GitHub: [MacharlaNagamanojreddy](https://github.com/MacharlaNagamanojreddy)
-- LinkedIn: [manoj-reddy-macharla-8a9888258](https://www.linkedin.com/in/manoj-reddy-macharla-8a9888258/)
+- LinkedIn: [nagamanoj-reddy-8a9888258](https://www.linkedin.com/in/nagamanoj-reddy-8a9888258/)
 
 ## License
 
