@@ -152,4 +152,4 @@ Created by **Macharla Naga Manoj Reddy** · [GitHub](https://github.com/Macharla
 
 ## License
 
-This repository is intended for assessment and portfolio use.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Macharla Naga Manoj Reddy.
